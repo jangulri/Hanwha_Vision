@@ -91,3 +91,11 @@
 |---|---|---|---|---|---|---|
 | [CVE-2018-6302](https://nvd.nist.gov/vuln/detail/CVE-2018-6302) | 2018-03-13 | 7.5 HIGH | SmartCam | SmartCam SNH-V6410PN(W) | DoS | 클라우드 서버의 신규 카메라 등록 차단 |
 | [CVE-2018-6301](https://nvd.nist.gov/vuln/detail/CVE-2018-6301) | 2018-03-13 | 7.5 HIGH | SmartCam | SmartCam SNH-V6410PN(W) | Unauthorized Access | 클라우드를 통한 임의 카메라 접근/모니터링 |
+
+## 외부 부품 (서드파티 SDK / 라이브러리) — 3건
+
+| CVE | 공개일 | CVSS | 장비 | 제품/모델 | 유형 | 요약 |
+|---|---|---|---|---|---|---|
+| [CVE-2023-46604](https://nvd.nist.gov/vuln/detail/CVE-2023-46604) | 2023-10-27 | 10.0 CRITICAL | Client SW | SSM/SSM Appliance <= 2.14.00, MGS Appliance <= 1.01.02 (Apache ActiveMQ 5.16.4) | Deserialization → RCE | 번들 ActiveMQ OpenWire 무인증 RCE (랜섬웨어 악용 사례 공지) |
+| [CVE-2021-32934](https://nvd.nist.gov/vuln/detail/CVE-2021-32934) | 2022-05-19 | 9.1 CRITICAL | NVR | XRN/QRN/LRN/HRX/PRN 다수 (ThroughTek Kalay P2P SDK, 2021-09 공지) | Cleartext / Info Disclosure | ThroughTek P2P SDK 통신 보호 미흡 → 영상·음성 등 민감정보 무단 접근 |
+| [CVE-2021-28372](https://nvd.nist.gov/vuln/detail/CVE-2021-28372) | 2021-08-17 | 8.3 HIGH | NVR | XRN/QRN/LRN/HRX/PRN 다수 (ThroughTek Kalay P2P SDK, 2021-09 공지) | Device Impersonation | Kalay 플랫폼 UID로 장치 사칭 → 연결 가로채기·계정 정보 탈취 |

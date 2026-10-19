@@ -17,7 +17,7 @@ DEVICE_KO = {
     "SmartCam": "SmartCam (가정용 SNH)",
     "Client SW": "클라이언트 SW / VMS / 툴",
 }
-CAT_ORDER = ["Web", "System/Firmware", "Network/Protocol", "Auth/Credential", "Crypto", "Client SW", "Cloud"]
+CAT_ORDER = ["Web", "System/Firmware", "Network/Protocol", "Auth/Credential", "Crypto", "Client SW", "Cloud", "Third-party"]
 CAT_KO = {
     "Web": "웹 (웹 UI / CGI / HTTP 서버)",
     "System/Firmware": "시스템 / 펌웨어",
@@ -26,6 +26,7 @@ CAT_KO = {
     "Crypto": "암호화 / 인증서 / 키",
     "Client SW": "클라이언트 SW (ActiveX, SSM 등)",
     "Cloud": "클라우드",
+    "Third-party": "외부 부품 (서드파티 SDK / 라이브러리)",
 }
 
 
@@ -51,6 +52,9 @@ def models(cve_id, c):
                 p = n["criteria"].split(":")
                 if p[2] == "h" and p[4] != "dvr":  # 'dvr' 은 모델 미지정 CPE
                     out.add(re.sub(r"^DVR_SHR(\d+)", r"SHR-\1", p[4].upper()))
+    adv = json.loads((DATA / "advisory_models.json").read_text()).get(cve_id)
+    if adv:
+        out.update(adv["models"])
     rec = DATA / "cveorg" / f"{cve_id}.json"
     if rec.exists():
         for a in json.loads(rec.read_text())["containers"]["cna"].get("affected", []):
@@ -173,7 +177,7 @@ def main():
 한화비전 카메라·레코더·관련 SW의 공개 CVE를 모아 장비별 / 취약점 분류별로 정리한 저장소.
 
 - 총 **{len(rows)}건** (최신 공개일: {max(r['published'] for r in rows)})
-- 출처: [NVD API 2.0](https://nvd.nist.gov/developers/vulnerabilities), [CVE.org](https://www.cve.org/) (Hanwha Vision CNA 레코드), [Hanwha Vision 보안 공지](https://www.hanwhavision.com/en/support/cybersecurity/report/)
+- 출처: [NVD API 2.0](https://nvd.nist.gov/developers/vulnerabilities), [CVE.org](https://www.cve.org/) (Hanwha Vision CNA 레코드), [Hanwha Vision 보안 공지](https://www.hanwhavision.com/global/support/cybersecurity) ([RSS](https://www.hanwhavision.com/global/support/cybersecurity/rss.xml))
 - 브랜드 변천: Samsung Techwin → Hanwha Techwin (2015) → Hanwha Vision (2023). 제품 브랜드는 Wisenet.
 
 ## 문서
@@ -184,7 +188,7 @@ def main():
 | [by-category.md](by-category.md) | 취약점 분류별 (웹 / 시스템·펌웨어 / 네트워크 / 인증 / 암호화 / 클라이언트 SW / 클라우드) |
 | [by-model.md](by-model.md) | 모델 시리즈·모델명 → CVE 인덱스 |
 | [cves.csv](cves.csv) | 전체 데이터 (엑셀용, 영향 모델 목록·원문 설명 포함) |
-| `data/` | NVD 원본(`nvd_cves.json`), CVE.org 레코드(`cveorg/`), 수동 분류표(`classification.csv`) |
+| `data/` | NVD 원본(`nvd_cves.json`), CVE.org 레코드(`cveorg/`), 수동 분류표(`classification.csv`), 공지 기준 영향 모델(`advisory_models.json`) |
 
 ## 요약 (장비 × 분류)
 
@@ -211,6 +215,7 @@ python3 scripts/build.py   # README / by-*.md / cves.csv 재생성
 - **Crypto**: 하드코딩 키, 취약한 펌웨어/파일 암호화, 인증서 검증 누락
 - **Client SW**: PC용 뷰어·관리툴(SmartViewer, iPOLiS Device Manager, SSM, Device Manager) 및 VMS 연동
 - **Cloud**: SmartCam 클라우드 서비스
+- **Third-party**: 한화 제품에 포함된 외부 SDK/라이브러리 취약점 중 제조사가 영향 있다고 공지한 것 (ThroughTek P2P SDK, Apache ActiveMQ). 영향 모델은 `data/advisory_models.json`
 
 > 분류·요약은 수동 작성이라 오류가 있을 수 있음. 정확한 영향 버전/패치는 각 CVE 링크와 제조사 리포트 확인.
 """

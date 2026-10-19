@@ -2,8 +2,8 @@
 
 한화비전 카메라·레코더·관련 SW의 공개 CVE를 모아 장비별 / 취약점 분류별로 정리한 저장소.
 
-- 총 **55건** (최신 공개일: 2026-04-28)
-- 출처: [NVD API 2.0](https://nvd.nist.gov/developers/vulnerabilities), [CVE.org](https://www.cve.org/) (Hanwha Vision CNA 레코드), [Hanwha Vision 보안 공지](https://www.hanwhavision.com/en/support/cybersecurity/report/)
+- 총 **58건** (최신 공개일: 2026-04-28)
+- 출처: [NVD API 2.0](https://nvd.nist.gov/developers/vulnerabilities), [CVE.org](https://www.cve.org/) (Hanwha Vision CNA 레코드), [Hanwha Vision 보안 공지](https://www.hanwhavision.com/global/support/cybersecurity) ([RSS](https://www.hanwhavision.com/global/support/cybersecurity/rss.xml))
 - 브랜드 변천: Samsung Techwin → Hanwha Techwin (2015) → Hanwha Vision (2023). 제품 브랜드는 Wisenet.
 
 ## 문서
@@ -14,18 +14,18 @@
 | [by-category.md](by-category.md) | 취약점 분류별 (웹 / 시스템·펌웨어 / 네트워크 / 인증 / 암호화 / 클라이언트 SW / 클라우드) |
 | [by-model.md](by-model.md) | 모델 시리즈·모델명 → CVE 인덱스 |
 | [cves.csv](cves.csv) | 전체 데이터 (엑셀용, 영향 모델 목록·원문 설명 포함) |
-| `data/` | NVD 원본(`nvd_cves.json`), CVE.org 레코드(`cveorg/`), 수동 분류표(`classification.csv`) |
+| `data/` | NVD 원본(`nvd_cves.json`), CVE.org 레코드(`cveorg/`), 수동 분류표(`classification.csv`), 공지 기준 영향 모델(`advisory_models.json`) |
 
 ## 요약 (장비 × 분류)
 
-| 장비 \ 분류 | Web | System/Firmware | Network/Protocol | Auth/Credential | Crypto | Client SW | Cloud | 합계 |
-|---|---|---|---|---|---|---|---|---|
-| IP Camera | 9 | 1 | 1 | 1 | 1 |  |  | **13** |
-| NVR | 9 | 1 |  | 2 | 2 |  |  | **14** |
-| DVR | 4 |  |  | 2 | 1 |  |  | **7** |
-| SmartCam | 1 | 4 | 1 | 2 |  |  | 2 | **10** |
-| Client SW |  |  |  |  | 1 | 10 |  | **11** |
-| **합계** | **23** | **6** | **2** | **7** | **5** | **10** | **2** | **55** |
+| 장비 \ 분류 | Web | System/Firmware | Network/Protocol | Auth/Credential | Crypto | Client SW | Cloud | Third-party | 합계 |
+|---|---|---|---|---|---|---|---|---|---|
+| IP Camera | 9 | 1 | 1 | 1 | 1 |  |  |  | **13** |
+| NVR | 9 | 1 |  | 2 | 2 |  |  | 2 | **16** |
+| DVR | 4 |  |  | 2 | 1 |  |  |  | **7** |
+| SmartCam | 1 | 4 | 1 | 2 |  |  | 2 |  | **10** |
+| Client SW |  |  |  |  | 1 | 10 |  | 1 | **12** |
+| **합계** | **23** | **6** | **2** | **7** | **5** | **10** | **2** | **3** | **58** |
 
 ## 전체 목록 (CVE ID 역순)
 
@@ -51,9 +51,12 @@
 | [CVE-2023-5747](https://nvd.nist.gov/vuln/detail/CVE-2023-5747) | 2023-11-13 | 7.2 HIGH | IP Camera | PNO-A6081R / PNV-A6081R (Wave on camera) | System/Firmware | Command Injection | 카메라 내 Wave 서버 설치 과정 명령 주입 → RCE |
 | [CVE-2023-5038](https://nvd.nist.gov/vuln/detail/CVE-2023-5038) | 2024-06-25 | 8.7 HIGH | IP Camera | A/Q/PNM 시리즈 (< 1.41.16, < 2.22.00) | Web | DoS | 조작된 URL로 웹 관리 페이지 접근 불가 (재부팅 필요) |
 | [CVE-2023-5037](https://nvd.nist.gov/vuln/detail/CVE-2023-5037) | 2023-11-13 | 7.1 HIGH | IP Camera | A/Q/PNM 시리즈 (< 1.41.16, < 2.22.00) | Web | Command Injection | 인증 후 요청 패킷 조작으로 명령 주입 |
+| [CVE-2023-46604](https://nvd.nist.gov/vuln/detail/CVE-2023-46604) | 2023-10-27 | 10.0 CRITICAL | Client SW | SSM/SSM Appliance <= 2.14.00, MGS Appliance <= 1.01.02 (Apache ActiveMQ 5.16.4) | Third-party | Deserialization → RCE | 번들 ActiveMQ OpenWire 무인증 RCE (랜섬웨어 악용 사례 공지) |
 | [CVE-2023-31996](https://nvd.nist.gov/vuln/detail/CVE-2023-31996) | 2023-05-23 | 8.8 HIGH | IP Camera | ANE-L7012R 1.41.01 등 다수 | Web | Command Injection | NAS 저장소 테스트 기능의 특수문자 미필터링 |
 | [CVE-2023-31995](https://nvd.nist.gov/vuln/detail/CVE-2023-31995) | 2023-05-23 | 5.4 MEDIUM | IP Camera | ANE-L7012R 1.41.01 등 다수 | Web | XSS | 웹 UI XSS |
 | [CVE-2023-31994](https://nvd.nist.gov/vuln/detail/CVE-2023-31994) | 2023-05-23 | 5.3 MEDIUM | IP Camera | ANE-L7012R / XNV-9082R 등 다수 | Network/Protocol | DoS | WS-Discovery/자체 디스커버리 서비스에 빈 UDP 패킷 → 서비스 중단 |
+| [CVE-2021-32934](https://nvd.nist.gov/vuln/detail/CVE-2021-32934) | 2022-05-19 | 9.1 CRITICAL | NVR | XRN/QRN/LRN/HRX/PRN 다수 (ThroughTek Kalay P2P SDK, 2021-09 공지) | Third-party | Cleartext / Info Disclosure | ThroughTek P2P SDK 통신 보호 미흡 → 영상·음성 등 민감정보 무단 접근 |
+| [CVE-2021-28372](https://nvd.nist.gov/vuln/detail/CVE-2021-28372) | 2021-08-17 | 8.3 HIGH | NVR | XRN/QRN/LRN/HRX/PRN 다수 (ThroughTek Kalay P2P SDK, 2021-09 공지) | Third-party | Device Impersonation | Kalay 플랫폼 UID로 장치 사칭 → 연결 가로채기·계정 정보 탈취 |
 | [CVE-2019-12223](https://nvd.nist.gov/vuln/detail/CVE-2019-12223) | 2019-09-05 | 7.5 HIGH | NVR | Hanwha SRN-472S / SRN-873S / SRN-1673S | Web | Stack BOF → DoS | 117자 초과 사용자명으로 메인 프로세스 오버플로 → 재부팅 |
 | [CVE-2018-6303](https://nvd.nist.gov/vuln/detail/CVE-2018-6303) | 2018-03-13 | 7.5 HIGH | SmartCam | SmartCam SNH-V6410PN(W) | System/Firmware | DoS | 변조된 펌웨어 업로드로 서비스 거부 |
 | [CVE-2018-6302](https://nvd.nist.gov/vuln/detail/CVE-2018-6302) | 2018-03-13 | 7.5 HIGH | SmartCam | SmartCam SNH-V6410PN(W) | Cloud | DoS | 클라우드 서버의 신규 카메라 등록 차단 |
@@ -104,5 +107,6 @@ python3 scripts/build.py   # README / by-*.md / cves.csv 재생성
 - **Crypto**: 하드코딩 키, 취약한 펌웨어/파일 암호화, 인증서 검증 누락
 - **Client SW**: PC용 뷰어·관리툴(SmartViewer, iPOLiS Device Manager, SSM, Device Manager) 및 VMS 연동
 - **Cloud**: SmartCam 클라우드 서비스
+- **Third-party**: 한화 제품에 포함된 외부 SDK/라이브러리 취약점 중 제조사가 영향 있다고 공지한 것 (ThroughTek P2P SDK, Apache ActiveMQ). 영향 모델은 `data/advisory_models.json`
 
 > 분류·요약은 수동 작성이라 오류가 있을 수 있음. 정확한 영향 버전/패치는 각 CVE 링크와 제조사 리포트 확인.

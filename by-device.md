@@ -20,7 +20,7 @@
 | [CVE-2023-31995](https://nvd.nist.gov/vuln/detail/CVE-2023-31995) | 2023-05-23 | 5.4 MEDIUM | ANE-L7012R 1.41.01 등 다수 | Web | XSS | 웹 UI XSS |
 | [CVE-2023-31994](https://nvd.nist.gov/vuln/detail/CVE-2023-31994) | 2023-05-23 | 5.3 MEDIUM | ANE-L7012R / XNV-9082R 등 다수 | Network/Protocol | DoS | WS-Discovery/자체 디스커버리 서비스에 빈 UDP 패킷 → 서비스 중단 |
 
-## NVR (SRN/XRN) — 14건
+## NVR (SRN/XRN) — 16건
 
 | CVE | 공개일 | CVSS | 제품/모델 | 분류 | 유형 | 요약 |
 |---|---|---|---|---|---|---|
@@ -31,6 +31,8 @@
 | [CVE-2024-41883](https://nvd.nist.gov/vuln/detail/CVE-2024-41883) | 2024-12-24 | 6.9 MEDIUM | XRN-420S <= 5.01.62 | Web | NULL Pointer Dereference | 특정 URL 파라미터 특수값 → NULL 참조/재부팅 |
 | [CVE-2024-41882](https://nvd.nist.gov/vuln/detail/CVE-2024-41882) | 2024-12-24 | 6.9 MEDIUM | XRN-420S <= 5.01.62 | Web | Stack BOF | URL 파라미터 대용량 입력 → 스택 오버플로/재부팅 |
 | [CVE-2023-6116](https://nvd.nist.gov/vuln/detail/CVE-2023-6116) | 2024-04-26 | 8.9 HIGH | XRN-420S <= 5.01.52 | Web | RCE | HTTP 요청 패킷 주입으로 임의 코드 실행 |
+| [CVE-2021-32934](https://nvd.nist.gov/vuln/detail/CVE-2021-32934) | 2022-05-19 | 9.1 CRITICAL | XRN/QRN/LRN/HRX/PRN 다수 (ThroughTek Kalay P2P SDK, 2021-09 공지) | Third-party | Cleartext / Info Disclosure | ThroughTek P2P SDK 통신 보호 미흡 → 영상·음성 등 민감정보 무단 접근 |
+| [CVE-2021-28372](https://nvd.nist.gov/vuln/detail/CVE-2021-28372) | 2021-08-17 | 8.3 HIGH | XRN/QRN/LRN/HRX/PRN 다수 (ThroughTek Kalay P2P SDK, 2021-09 공지) | Third-party | Device Impersonation | Kalay 플랫폼 UID로 장치 사칭 → 연결 가로채기·계정 정보 탈취 |
 | [CVE-2019-12223](https://nvd.nist.gov/vuln/detail/CVE-2019-12223) | 2019-09-05 | 7.5 HIGH | Hanwha SRN-472S / SRN-873S / SRN-1673S | Web | Stack BOF → DoS | 117자 초과 사용자명으로 메인 프로세스 오버플로 → 재부팅 |
 | [CVE-2017-7912](https://nvd.nist.gov/vuln/detail/CVE-2017-7912) | 2019-04-08 | 9.8 CRITICAL | Hanwha SRN-4000 < v2.16_170401 | Auth/Credential | Auth Bypass | 조작된 HTTP 요청/응답으로 관리자 페이지 무인증 접근 |
 | [CVE-2017-16524](https://nvd.nist.gov/vuln/detail/CVE-2017-16524) | 2017-11-06 | 8.8 HIGH | Samsung SRN-1670D (Web Viewer 1.0.0.193) | Web | Unrestricted File Upload → RCE | network_ssl_upload.php로 PHP 웹셸 업로드 (CVE-2015-8279와 체인) |
@@ -66,11 +68,12 @@
 | [CVE-2018-6295](https://nvd.nist.gov/vuln/detail/CVE-2018-6295) | 2018-03-13 | 9.8 CRITICAL | SmartCam SNH-V6410PN(W) | Network/Protocol | Cleartext Communication | 원격 제어/통신 비암호화 |
 | [CVE-2018-6294](https://nvd.nist.gov/vuln/detail/CVE-2018-6294) | 2018-03-13 | 9.8 CRITICAL | SmartCam SNH-V6410PN(W) | System/Firmware | Insecure Firmware Update | 펌웨어 업데이트 무결성/보안 검증 부재 |
 
-## 클라이언트 SW / VMS / 툴 — 11건
+## 클라이언트 SW / VMS / 툴 — 12건
 
 | CVE | 공개일 | CVSS | 제품/모델 | 분류 | 유형 | 요약 |
 |---|---|---|---|---|---|---|
 | [CVE-2025-52601](https://nvd.nist.gov/vuln/detail/CVE-2025-52601) | 2025-12-26 | 6.3 MEDIUM | Device Manager < 2.9.3.1 | Crypto | Hardcoded Key | 민감정보 암호화 키 하드코딩 |
+| [CVE-2023-46604](https://nvd.nist.gov/vuln/detail/CVE-2023-46604) | 2023-10-27 | 10.0 CRITICAL | SSM/SSM Appliance <= 2.14.00, MGS Appliance <= 1.01.02 (Apache ActiveMQ 5.16.4) | Third-party | Deserialization → RCE | 번들 ActiveMQ OpenWire 무인증 RCE (랜섬웨어 악용 사례 공지) |
 | [CVE-2017-5169](https://nvd.nist.gov/vuln/detail/CVE-2017-5169) | 2017-02-13 | 7.5 HIGH | Smart Security Manager <= 1.5 | Client SW | CSRF → RCE | Redis/Apache Felix Gogo 서버 CSRF로 원격 셸 획득 |
 | [CVE-2017-5168](https://nvd.nist.gov/vuln/detail/CVE-2017-5168) | 2017-02-13 | 7.5 HIGH | Smart Security Manager <= 1.5 | Client SW | Path Traversal | ActiveMQ Broker 경로 조작으로 임의 파일 접근 → RCE 가능 |
 | [CVE-2016-15046](https://nvd.nist.gov/vuln/detail/CVE-2016-15046) | 2025-07-25 | 8.6 HIGH | Smart Security Manager (SSM) 1.32/1.4 | Client SW | RCE (CORS/ActiveMQ) | 번들 ActiveMQ(8161) PUT 메서드 + CORS 우회로 SYSTEM 권한 코드 실행 |

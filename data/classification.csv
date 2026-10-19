@@ -54,3 +54,6 @@ CVE-2025-52599,IP Camera,QNV-C8012 < 2.22.05 등 다수,Auth/Credential,Improper
 CVE-2025-52600,IP Camera,QNV-C8012 < 2.22.05 등 다수,Web,Improper Input Validation,영상 분석 기능 입력 검증 미흡 → 사용자 PC에서 명령 실행
 CVE-2025-52601,Client SW,Device Manager < 2.9.3.1,Crypto,Hardcoded Key,민감정보 암호화 키 하드코딩
 CVE-2025-8075,IP Camera,QNV-C8012 < 2.22.05 등 다수,Web,XSS,XML 요청 메시지 검증 미흡 → XSS
+CVE-2021-32934,NVR,"XRN/QRN/LRN/HRX/PRN 다수 (ThroughTek Kalay P2P SDK, 2021-09 공지)",Third-party,Cleartext / Info Disclosure,ThroughTek P2P SDK 통신 보호 미흡 → 영상·음성 등 민감정보 무단 접근
+CVE-2021-28372,NVR,"XRN/QRN/LRN/HRX/PRN 다수 (ThroughTek Kalay P2P SDK, 2021-09 공지)",Third-party,Device Impersonation,Kalay 플랫폼 UID로 장치 사칭 → 연결 가로채기·계정 정보 탈취
+CVE-2023-46604,Client SW,"SSM/SSM Appliance <= 2.14.00, MGS Appliance <= 1.01.02 (Apache ActiveMQ 5.16.4)",Third-party,Deserialization → RCE,번들 ActiveMQ OpenWire 무인증 RCE (랜섬웨어 악용 사례 공지)

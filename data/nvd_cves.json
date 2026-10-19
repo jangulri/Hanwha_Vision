@@ -5081,6 +5081,364 @@
    }
   ]
  },
+ "CVE-2021-28372": {
+  "id": "CVE-2021-28372",
+  "sourceIdentifier": "cve@mitre.org",
+  "published": "2021-08-17T22:15:08.053",
+  "lastModified": "2026-06-17T03:46:17.650",
+  "vulnStatus": "Modified",
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "ThroughTek's Kalay Platform 2.0 network allows an attacker to impersonate an arbitrary ThroughTek (TUTK) device given a valid 20-byte uniquely assigned identifier (UID). This could result in an attacker hijacking a victim's connection and forcing them into supplying credentials needed to access the victim TUTK device."
+   },
+   {
+    "lang": "es",
+    "value": "La red ThroughTek Kalay Platform versi\u00f3n 2.0, permite a un atacante hacerse pasar por un dispositivo arbitrario de ThroughTek (TUTK) si se le da un identificador \u00fanico (UID) v\u00e1lido de 20 bytes. Esto podr\u00eda resultar a un atacante secuestrar la conexi\u00f3n de una v\u00edctima y la obligara a suministrar las credenciales necesarias para acceder al dispositivo TUTK de la v\u00edctima."
+   }
+  ],
+  "affected": [
+   {
+    "source": "cve@mitre.org",
+    "affectedData": [
+     {
+      "vendor": "n/a",
+      "product": "n/a",
+      "versions": [
+       {
+        "version": "n/a",
+        "status": "affected"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "cvssData": {
+      "version": "3.1",
+      "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "baseScore": 8.3,
+      "baseSeverity": "HIGH",
+      "attackVector": "NETWORK",
+      "attackComplexity": "HIGH",
+      "privilegesRequired": "NONE",
+      "userInteraction": "REQUIRED",
+      "scope": "CHANGED",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "availabilityImpact": "HIGH"
+     },
+     "exploitabilityScore": 1.6,
+     "impactScore": 6.0
+    }
+   ],
+   "cvssMetricV2": [
+    {
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "cvssData": {
+      "version": "2.0",
+      "vectorString": "AV:N/AC:H/Au:N/C:C/I:C/A:C",
+      "baseScore": 7.6,
+      "accessVector": "NETWORK",
+      "accessComplexity": "HIGH",
+      "authentication": "NONE",
+      "confidentialityImpact": "COMPLETE",
+      "integrityImpact": "COMPLETE",
+      "availabilityImpact": "COMPLETE"
+     },
+     "baseSeverity": "HIGH",
+     "exploitabilityScore": 4.9,
+     "impactScore": 10.0,
+     "acInsufInfo": false,
+     "obtainAllPrivilege": false,
+     "obtainUserPrivilege": false,
+     "obtainOtherPrivilege": false,
+     "userInteractionRequired": true
+    }
+   ]
+  },
+  "weaknesses": [
+   {
+    "source": "nvd@nist.gov",
+    "type": "Primary",
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-290"
+     }
+    ]
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "operator": "OR",
+      "negate": false,
+      "cpeMatch": [
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:a:throughtek:kalay_p2p_software_development_kit:*:*:*:*:*:*:*:*",
+        "versionEndExcluding": "3.1.10",
+        "matchCriteriaId": "2C5FB081-C575-4312-BE23-6F54FD14B819"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "references": [
+   {
+    "url": "https://github.com/fireeye/Vulnerability-Disclosures/blob/master/FEYE-2021-0020/FEYE-2021-0020.md",
+    "source": "cve@mitre.org",
+    "tags": [
+     "Mitigation",
+     "Third Party Advisory"
+    ]
+   },
+   {
+    "url": "https://www.fireeye.com/blog/threat-research/2021/08/mandiant-discloses-critical-vulnerability-affecting-iot-devices.html",
+    "source": "cve@mitre.org",
+    "tags": [
+     "Exploit",
+     "Mitigation",
+     "Third Party Advisory"
+    ]
+   },
+   {
+    "url": "https://www.throughtek.com/kalay_overview.html",
+    "source": "cve@mitre.org",
+    "tags": [
+     "Broken Link",
+     "Vendor Advisory"
+    ]
+   },
+   {
+    "url": "https://github.com/fireeye/Vulnerability-Disclosures/blob/master/FEYE-2021-0020/FEYE-2021-0020.md",
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mitigation",
+     "Third Party Advisory"
+    ]
+   },
+   {
+    "url": "https://www.fireeye.com/blog/threat-research/2021/08/mandiant-discloses-critical-vulnerability-affecting-iot-devices.html",
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Mitigation",
+     "Third Party Advisory"
+    ]
+   },
+   {
+    "url": "https://www.throughtek.com/kalay_overview.html",
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Broken Link",
+     "Vendor Advisory"
+    ]
+   }
+  ]
+ },
+ "CVE-2021-32934": {
+  "id": "CVE-2021-32934",
+  "sourceIdentifier": "ics-cert@hq.dhs.gov",
+  "published": "2022-05-19T18:15:09.237",
+  "lastModified": "2026-06-17T03:53:49.657",
+  "vulnStatus": "Modified",
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "The affected ThroughTek P2P products (SDKs using versions before 3.1.5, any versions with nossl tag, device firmware not using AuthKey for IOTC conneciton, firmware using AVAPI module without enabling DTLS mechanism, and firmware using P2PTunnel or RDT module) do not sufficiently protect data transferred between the local device and ThroughTek servers. This can allow an attacker to access sensitive information, such as camera feeds."
+   },
+   {
+    "lang": "es",
+    "value": "Los productos P2P de ThroughTek afectados (SDKs que usan versiones anteriores a 3.1.5, cualquier versi\u00f3n con la etiqueta nossl, el firmware del dispositivo que no usa AuthKey para la conexi\u00f3n IOTC, el firmware que usa el m\u00f3dulo AVAPI sin activar el mecanismo DTLS, y el firmware que usa el m\u00f3dulo P2PTunnel o RDT) no protegen suficientemente los datos transferidos entre el dispositivo local y los servidores de ThroughTek. Esto puede permitir a un atacante acceder a informaci\u00f3n confidencial, como la alimentaci\u00f3n de la c\u00e1mara"
+   }
+  ],
+  "affected": [
+   {
+    "source": "ics-cert@hq.dhs.gov",
+    "affectedData": [
+     {
+      "vendor": "ThroughTek",
+      "product": "P2P SDK",
+      "versions": [
+       {
+        "version": "all with nossl tag",
+        "status": "affected"
+       },
+       {
+        "version": "firmware using AuthKey for IOTC connection",
+        "status": "unaffected"
+       },
+       {
+        "version": "firmware using AVAPI module without enabling DTLS mechanism",
+        "status": "affected"
+       },
+       {
+        "version": "firmware using P2PTunnel or RDT module",
+        "status": "affected"
+       },
+       {
+        "version": "All",
+        "lessThanOrEqual": "3.1.5",
+        "versionType": "custom",
+        "status": "affected"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "source": "ics-cert@hq.dhs.gov",
+     "type": "Secondary",
+     "cvssData": {
+      "version": "3.1",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "baseScore": 9.1,
+      "baseSeverity": "CRITICAL",
+      "attackVector": "NETWORK",
+      "attackComplexity": "LOW",
+      "privilegesRequired": "NONE",
+      "userInteraction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "availabilityImpact": "NONE"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.2
+    },
+    {
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "cvssData": {
+      "version": "3.1",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "baseScore": 7.5,
+      "baseSeverity": "HIGH",
+      "attackVector": "NETWORK",
+      "attackComplexity": "LOW",
+      "privilegesRequired": "NONE",
+      "userInteraction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "NONE",
+      "availabilityImpact": "NONE"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 3.6
+    }
+   ],
+   "cvssMetricV2": [
+    {
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "cvssData": {
+      "version": "2.0",
+      "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+      "baseScore": 5.0,
+      "accessVector": "NETWORK",
+      "accessComplexity": "LOW",
+      "authentication": "NONE",
+      "confidentialityImpact": "PARTIAL",
+      "integrityImpact": "NONE",
+      "availabilityImpact": "NONE"
+     },
+     "baseSeverity": "MEDIUM",
+     "exploitabilityScore": 10.0,
+     "impactScore": 2.9,
+     "acInsufInfo": false,
+     "obtainAllPrivilege": false,
+     "obtainUserPrivilege": false,
+     "obtainOtherPrivilege": false,
+     "userInteractionRequired": false
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "timestamp": "2025-04-16T15:54:43.160260Z",
+      "id": "CVE-2021-32934",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "weaknesses": [
+   {
+    "source": "ics-cert@hq.dhs.gov",
+    "type": "Secondary",
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-319"
+     }
+    ]
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "operator": "OR",
+      "negate": false,
+      "cpeMatch": [
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:a:throughtek:kalay_p2p_software_development_kit:*:*:*:*:*:*:*:*",
+        "versionEndIncluding": "3.1.5",
+        "matchCriteriaId": "C57DEF3D-1F13-4F99-BC33-883D0C955EC4"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "references": [
+   {
+    "url": "https://www.cisa.gov/uscert/ics/advisories/icsa-21-166-01",
+    "source": "ics-cert@hq.dhs.gov",
+    "tags": [
+     "Third Party Advisory",
+     "US Government Resource"
+    ]
+   },
+   {
+    "url": "https://www.cisa.gov/uscert/ics/advisories/icsa-21-166-01",
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory",
+     "US Government Resource"
+    ]
+   }
+  ]
+ },
  "CVE-2023-31994": {
   "id": "CVE-2023-31994",
   "sourceIdentifier": "cve@mitre.org",
@@ -24075,6 +24433,407 @@
     "source": "af854a3a-2127-422b-91ae-364da2661108",
     "tags": [
      "Vendor Advisory"
+    ]
+   }
+  ]
+ },
+ "CVE-2023-46604": {
+  "id": "CVE-2023-46604",
+  "sourceIdentifier": "security@apache.org",
+  "published": "2023-10-27T15:15:14.017",
+  "lastModified": "2026-06-17T06:31:11.370",
+  "vulnStatus": "Analyzed",
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "The Java OpenWire protocol marshaller is vulnerable to Remote Code \nExecution. This vulnerability may allow a remote attacker with network \naccess to either a Java-based OpenWire broker or client to run arbitrary\n shell commands by manipulating serialized class types in the OpenWire \nprotocol to cause either the client or the broker (respectively) to \ninstantiate any class on the classpath.\n\nUsers are recommended to upgrade\n both brokers and clients to version 5.15.16, 5.16.7, 5.17.6, or 5.18.3 \nwhich fixes this issue."
+   },
+   {
+    "lang": "es",
+    "value": "Apache ActiveMQ es vulnerable a la ejecuci\u00f3n remota de c\u00f3digo. La vulnerabilidad puede permitir que un atacante remoto con acceso a la red de un corredor ejecute comandos de shell arbitrarios manipulando tipos de clases serializadas en el protocolo OpenWire para hacer que el corredor cree una instancia de cualquier clase en el classpath. Se recomienda a los usuarios actualizar a la versi\u00f3n 5.15.16, 5.16.7, 5.17.6 o 5.18.3, que soluciona este problema."
+   }
+  ],
+  "affected": [
+   {
+    "source": "security@apache.org",
+    "affectedData": [
+     {
+      "vendor": "Apache Software Foundation",
+      "product": "Apache ActiveMQ",
+      "defaultStatus": "unaffected",
+      "collectionURL": "https://repo.maven.apache.org/maven2",
+      "packageName": "org.apache.activemq:activemq-client",
+      "versions": [
+       {
+        "version": "5.18.0",
+        "lessThan": "5.18.3",
+        "versionType": "semver",
+        "status": "affected"
+       },
+       {
+        "version": "5.17.0",
+        "lessThan": "5.17.6",
+        "versionType": "semver",
+        "status": "affected"
+       },
+       {
+        "version": "5.16.0",
+        "lessThan": "5.16.7",
+        "versionType": "semver",
+        "status": "affected"
+       },
+       {
+        "version": "0",
+        "lessThan": "5.15.16",
+        "versionType": "semver",
+        "status": "affected"
+       }
+      ]
+     },
+     {
+      "vendor": "Apache Software Foundation",
+      "product": "Apache ActiveMQ Legacy OpenWire Module",
+      "defaultStatus": "unaffected",
+      "collectionURL": "https://repo.maven.apache.org/maven2",
+      "packageName": "org.apache.activemq:activemq-openwire-legacy",
+      "versions": [
+       {
+        "version": "5.18.0",
+        "lessThan": "5.18.3",
+        "versionType": "semver",
+        "status": "affected"
+       },
+       {
+        "version": "5.17.0",
+        "lessThan": "5.17.6",
+        "versionType": "semver",
+        "status": "affected"
+       },
+       {
+        "version": "5.16.0",
+        "lessThan": "5.16.7",
+        "versionType": "semver",
+        "status": "affected"
+       },
+       {
+        "version": "5.8.0",
+        "lessThan": "5.15.16",
+        "versionType": "semver",
+        "status": "affected"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "source": "security@apache.org",
+     "type": "Secondary",
+     "cvssData": {
+      "version": "3.1",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H",
+      "baseScore": 10.0,
+      "baseSeverity": "CRITICAL",
+      "attackVector": "NETWORK",
+      "attackComplexity": "LOW",
+      "privilegesRequired": "NONE",
+      "userInteraction": "NONE",
+      "scope": "CHANGED",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "HIGH",
+      "availabilityImpact": "HIGH"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 6.0
+    },
+    {
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "cvssData": {
+      "version": "3.1",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "attackVector": "NETWORK",
+      "attackComplexity": "LOW",
+      "privilegesRequired": "NONE",
+      "userInteraction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "availabilityImpact": "HIGH"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "timestamp": "2025-02-04T15:16:07.619940Z",
+      "id": "CVE-2023-46604",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "cisaExploitAdd": "2023-11-02",
+  "cisaActionDue": "2023-11-23",
+  "cisaRequiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+  "cisaVulnerabilityName": "Apache ActiveMQ Deserialization of Untrusted Data Vulnerability",
+  "weaknesses": [
+   {
+    "source": "security@apache.org",
+    "type": "Secondary",
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-502"
+     }
+    ]
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "operator": "OR",
+      "negate": false,
+      "cpeMatch": [
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:a:apache:activemq:*:*:*:*:*:*:*:*",
+        "versionEndExcluding": "5.15.16",
+        "matchCriteriaId": "28B695E3-E637-44DC-BF2C-A24943EADBA1"
+       },
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:a:apache:activemq:*:*:*:*:*:*:*:*",
+        "versionStartIncluding": "5.16.0",
+        "versionEndExcluding": "5.16.7",
+        "matchCriteriaId": "D8A5C039-10BA-4D0E-A243-6B313721C7FF"
+       },
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:a:apache:activemq:*:*:*:*:*:*:*:*",
+        "versionStartIncluding": "5.17.0",
+        "versionEndExcluding": "5.17.6",
+        "matchCriteriaId": "5C8395C4-40D7-4BD3-970B-3F0E32BCB771"
+       },
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:a:apache:activemq:*:*:*:*:*:*:*:*",
+        "versionStartIncluding": "5.18.0",
+        "versionEndExcluding": "5.18.3",
+        "matchCriteriaId": "CDA18155-D2AD-459A-94C7-136F981FD252"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "operator": "OR",
+      "negate": false,
+      "cpeMatch": [
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:a:apache:activemq_legacy_openwire_module:*:*:*:*:*:*:*:*",
+        "versionEndExcluding": "5.15.16",
+        "matchCriteriaId": "2D92110D-B913-4431-B7EB-0C949544E7B8"
+       },
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:a:apache:activemq_legacy_openwire_module:*:*:*:*:*:*:*:*",
+        "versionStartIncluding": "5.16.0",
+        "versionEndExcluding": "5.16.7",
+        "matchCriteriaId": "8476D8D6-8394-4CD0-9E8C-41DCD96983BE"
+       },
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:a:apache:activemq_legacy_openwire_module:*:*:*:*:*:*:*:*",
+        "versionStartIncluding": "5.17.0",
+        "versionEndExcluding": "5.17.6",
+        "matchCriteriaId": "050649B9-4196-4BA1-9323-6B49E45B2E98"
+       },
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:a:apache:activemq_legacy_openwire_module:*:*:*:*:*:*:*:*",
+        "versionStartIncluding": "5.18.0",
+        "versionEndExcluding": "5.18.3",
+        "matchCriteriaId": "CE9AE45E-8CDE-4083-A996-D0E90EA0A792"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "operator": "OR",
+      "negate": false,
+      "cpeMatch": [
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:o:debian:debian_linux:10.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "07B237A9-69A3-4A9C-9DA0-4E06BD37AE73"
+       },
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:o:debian:debian_linux:11.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FA6FEEC2-9F11-4643-8827-749718254FED"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "operator": "OR",
+      "negate": false,
+      "cpeMatch": [
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:a:netapp:e-series_santricity_unified_manager:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BB695329-036B-447D-BEB0-AA4D89D1D99C"
+       },
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:a:netapp:e-series_santricity_web_services_proxy:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "23F148EC-6D6D-4C4F-B57C-CFBCD3D32B41"
+       },
+       {
+        "vulnerable": true,
+        "criteria": "cpe:2.3:a:netapp:santricity_storage_plugin:-:*:*:*:*:vcenter:*:*",
+        "matchCriteriaId": "82E94B87-065E-475F-815C-F49978CE22FC"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "references": [
+   {
+    "url": "http://seclists.org/fulldisclosure/2024/Apr/18",
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ]
+   },
+   {
+    "url": "https://activemq.apache.org/security-advisories.data/CVE-2023-46604-announcement.txt",
+    "source": "security@apache.org",
+    "tags": [
+     "Vendor Advisory"
+    ]
+   },
+   {
+    "url": "https://lists.debian.org/debian-lts-announce/2023/11/msg00013.html",
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List"
+    ]
+   },
+   {
+    "url": "https://packetstormsecurity.com/files/175676/Apache-ActiveMQ-Unauthenticated-Remote-Code-Execution.html",
+    "source": "security@apache.org",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ]
+   },
+   {
+    "url": "https://security.netapp.com/advisory/ntap-20231110-0010/",
+    "source": "security@apache.org",
+    "tags": [
+     "Third Party Advisory"
+    ]
+   },
+   {
+    "url": "https://www.openwall.com/lists/oss-security/2023/10/27/5",
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List"
+    ]
+   },
+   {
+    "url": "http://seclists.org/fulldisclosure/2024/Apr/18",
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ]
+   },
+   {
+    "url": "https://activemq.apache.org/security-advisories.data/CVE-2023-46604-announcement.txt",
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Vendor Advisory"
+    ]
+   },
+   {
+    "url": "https://lists.debian.org/debian-lts-announce/2023/11/msg00013.html",
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List"
+    ]
+   },
+   {
+    "url": "https://lists.debian.org/debian-lts-announce/2024/10/msg00027.html",
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List"
+    ]
+   },
+   {
+    "url": "https://packetstormsecurity.com/files/175676/Apache-ActiveMQ-Unauthenticated-Remote-Code-Execution.html",
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ]
+   },
+   {
+    "url": "https://security.netapp.com/advisory/ntap-20231110-0010/",
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ]
+   },
+   {
+    "url": "https://www.openwall.com/lists/oss-security/2023/10/27/5",
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List"
+    ]
+   },
+   {
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-46604",
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Third Party Advisory",
+     "US Government Resource"
     ]
    }
   ]
