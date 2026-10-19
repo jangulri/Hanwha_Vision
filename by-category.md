@@ -41,11 +41,10 @@
 | [CVE-2018-6297](https://nvd.nist.gov/vuln/detail/CVE-2018-6297) | 2018-03-13 | 9.8 CRITICAL | SmartCam | SmartCam SNH-V6410PN(W) | Buffer Overflow | 버퍼 오버플로 |
 | [CVE-2018-6294](https://nvd.nist.gov/vuln/detail/CVE-2018-6294) | 2018-03-13 | 9.8 CRITICAL | SmartCam | SmartCam SNH-V6410PN(W) | Insecure Firmware Update | 펌웨어 업데이트 무결성/보안 검증 부재 |
 
-## 네트워크 서비스 / 프로토콜 — 3건
+## 네트워크 서비스 / 프로토콜 — 2건
 
 | CVE | 공개일 | CVSS | 장비 | 제품/모델 | 유형 | 요약 |
 |---|---|---|---|---|---|---|
-| [CVE-2026-20801](https://nvd.nist.gov/vuln/detail/CVE-2026-20801) | 2026-03-03 | 5.6 MEDIUM | Client SW | Gallagher Hanwha VMS integration < 9.10.025 | Cleartext Transmission | 연동 컴포넌트 평문 전송 → 로컬망에서 라이브 영상 열람 (서드파티 Gallagher) |
 | [CVE-2023-31994](https://nvd.nist.gov/vuln/detail/CVE-2023-31994) | 2023-05-23 | 5.3 MEDIUM | IP Camera | ANE-L7012R / XNV-9082R 등 다수 | DoS | WS-Discovery/자체 디스커버리 서비스에 빈 UDP 패킷 → 서비스 중단 |
 | [CVE-2018-6295](https://nvd.nist.gov/vuln/detail/CVE-2018-6295) | 2018-03-13 | 9.8 CRITICAL | SmartCam | SmartCam SNH-V6410PN(W) | Cleartext Communication | 원격 제어/통신 비암호화 |
 

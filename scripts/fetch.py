@@ -15,6 +15,10 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 NVD = "https://services.nvd.nist.gov/rest/json/cves/2.0"
 HANWHA_CNA = "fc9afe74-3f80-4fb7-a313-e6f036a89882"
+# 검토 후 제외한 CVE (한화 제품 아님 등)
+EXCLUDE = {
+    "CVE-2026-20801",  # Gallagher 의 Hanwha VMS 연동 모듈 (서드파티)
+}
 
 QUERIES = [f"sourceIdentifier={HANWHA_CNA}", "virtualMatchString=cpe:2.3:*:hanwhavision"] + [
     "keywordSearch=" + urllib.parse.quote(k)
@@ -59,7 +63,7 @@ def main():
         except Exception as e:
             print(f"CVE.org {cid}: {e}")
 
-    new = sorted(set(found) - classified)
+    new = sorted(set(found) - classified - EXCLUDE)
     if new:
         print(f"\n새 후보 {len(new)}건 (확인 후 classification.csv 추가 + nvd_cves.json 에 반영됨):")
         for cid in new:

@@ -2,7 +2,7 @@
 
 한화비전 카메라·레코더·관련 SW의 공개 CVE를 모아 장비별 / 취약점 분류별로 정리한 저장소.
 
-- 총 **56건** (최신 공개일: 2026-04-28)
+- 총 **55건** (최신 공개일: 2026-04-28)
 - 출처: [NVD API 2.0](https://nvd.nist.gov/developers/vulnerabilities), [CVE.org](https://www.cve.org/) (Hanwha Vision CNA 레코드), [Hanwha Vision 보안 공지](https://www.hanwhavision.com/en/support/cybersecurity/report/)
 - 브랜드 변천: Samsung Techwin → Hanwha Techwin (2015) → Hanwha Vision (2023). 제품 브랜드는 Wisenet.
 
@@ -24,14 +24,13 @@
 | NVR | 9 | 1 |  | 2 | 2 |  |  | **14** |
 | DVR | 4 |  |  | 2 | 1 |  |  | **7** |
 | SmartCam | 1 | 4 | 1 | 2 |  |  | 2 | **10** |
-| Client SW |  |  | 1 |  | 1 | 10 |  | **12** |
-| **합계** | **23** | **6** | **3** | **7** | **5** | **10** | **2** | **56** |
+| Client SW |  |  |  |  | 1 | 10 |  | **11** |
+| **합계** | **23** | **6** | **2** | **7** | **5** | **10** | **2** | **55** |
 
 ## 전체 목록 (CVE ID 역순)
 
 | CVE | 공개일 | CVSS | 장비 | 제품/모델 | 분류 | 유형 | 요약 |
 |---|---|---|---|---|---|---|---|
-| [CVE-2026-20801](https://nvd.nist.gov/vuln/detail/CVE-2026-20801) | 2026-03-03 | 5.6 MEDIUM | Client SW | Gallagher Hanwha VMS integration < 9.10.025 | Network/Protocol | Cleartext Transmission | 연동 컴포넌트 평문 전송 → 로컬망에서 라이브 영상 열람 (서드파티 Gallagher) |
 | [CVE-2025-8075](https://nvd.nist.gov/vuln/detail/CVE-2025-8075) | 2025-12-26 | 5.8 MEDIUM | IP Camera | QNV-C8012 < 2.22.05 등 다수 | Web | XSS | XML 요청 메시지 검증 미흡 → XSS |
 | [CVE-2025-52601](https://nvd.nist.gov/vuln/detail/CVE-2025-52601) | 2025-12-26 | 6.3 MEDIUM | Client SW | Device Manager < 2.9.3.1 | Crypto | Hardcoded Key | 민감정보 암호화 키 하드코딩 |
 | [CVE-2025-52600](https://nvd.nist.gov/vuln/detail/CVE-2025-52600) | 2025-12-26 | 5.2 MEDIUM | IP Camera | QNV-C8012 < 2.22.05 등 다수 | Web | Improper Input Validation | 영상 분석 기능 입력 검증 미흡 → 사용자 PC에서 명령 실행 |

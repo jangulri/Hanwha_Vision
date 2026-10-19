@@ -66,11 +66,10 @@
 | [CVE-2018-6295](https://nvd.nist.gov/vuln/detail/CVE-2018-6295) | 2018-03-13 | 9.8 CRITICAL | SmartCam SNH-V6410PN(W) | Network/Protocol | Cleartext Communication | 원격 제어/통신 비암호화 |
 | [CVE-2018-6294](https://nvd.nist.gov/vuln/detail/CVE-2018-6294) | 2018-03-13 | 9.8 CRITICAL | SmartCam SNH-V6410PN(W) | System/Firmware | Insecure Firmware Update | 펌웨어 업데이트 무결성/보안 검증 부재 |
 
-## 클라이언트 SW / VMS / 툴 — 12건
+## 클라이언트 SW / VMS / 툴 — 11건
 
 | CVE | 공개일 | CVSS | 제품/모델 | 분류 | 유형 | 요약 |
 |---|---|---|---|---|---|---|
-| [CVE-2026-20801](https://nvd.nist.gov/vuln/detail/CVE-2026-20801) | 2026-03-03 | 5.6 MEDIUM | Gallagher Hanwha VMS integration < 9.10.025 | Network/Protocol | Cleartext Transmission | 연동 컴포넌트 평문 전송 → 로컬망에서 라이브 영상 열람 (서드파티 Gallagher) |
 | [CVE-2025-52601](https://nvd.nist.gov/vuln/detail/CVE-2025-52601) | 2025-12-26 | 6.3 MEDIUM | Device Manager < 2.9.3.1 | Crypto | Hardcoded Key | 민감정보 암호화 키 하드코딩 |
 | [CVE-2017-5169](https://nvd.nist.gov/vuln/detail/CVE-2017-5169) | 2017-02-13 | 7.5 HIGH | Smart Security Manager <= 1.5 | Client SW | CSRF → RCE | Redis/Apache Felix Gogo 서버 CSRF로 원격 셸 획득 |
 | [CVE-2017-5168](https://nvd.nist.gov/vuln/detail/CVE-2017-5168) | 2017-02-13 | 7.5 HIGH | Smart Security Manager <= 1.5 | Client SW | Path Traversal | ActiveMQ Broker 경로 조작으로 임의 파일 접근 → RCE 가능 |
